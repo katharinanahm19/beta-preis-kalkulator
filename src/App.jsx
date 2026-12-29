@@ -238,7 +238,7 @@ export default function BetaPreisKalkulator() {
       setVisible(false);
       setTimeout(() => setVisible(true), 60);
     } catch {
-      setError("Analyse fehlgeschlagen. Bitte Outcome-Text prüfen und nochmal versuchen.");
+      setError("Das hat gerade nicht geklappt. Bitte versuch es in ein paar Minuten nochmal. Kommt der Fehler wieder, melde dich bitte beim Team.");
     } finally {
       setLoading(false);
     }
